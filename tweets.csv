@@ -1,0 +1,9 @@
+tweet,sentiment
+"I love this product!",positive
+"This is the worst service ever!",negative
+"It's okay, nothing special",neutral
+"Absolutely fantastic experience",positive
+"I hate waiting in line",negative
+"I hate python",negative
+"I love python ",positive
+"I love python, but iam not interested in python ",negative
