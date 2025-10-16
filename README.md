@@ -1,4 +1,4 @@
-# simple-beginner-projects
+# simple projects 
 Tweet Sentiment Analysis Dashboard
 
 This project is a Streamlit-based web application that allows users to analyze the sentiment of tweets in real-time. It uses Natural Language Processing (NLP) techniques and a Logistic Regression model to classify tweets as positive, negative, or neutral.
